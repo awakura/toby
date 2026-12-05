@@ -39,8 +39,9 @@ C-c C-u 上のヘディングへ移動
 
 
 Org-modeのExport
-C-c C-2 h (setect html export) h (export as file)
+C-c C-e h h (setect html export) h (export as file)
 　教養番組はこれでいくか？
+
 
 
 M-↑	見出しを前に移動

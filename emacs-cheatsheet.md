@@ -19,20 +19,63 @@ ___
 
 * Emacs cheat sheet
 
+** window
+
 C-x 3 左右分割
 C-x 0 現在のWindow閉じる
 
-Org-modeのExpot
-C-c C-2 h (setect html export) h (export as file)
-　教養番組はこれでいくか？
 
+** line number
 
 M-x display-line-numbers-mode  // バッファ単位 toggle
 
 
+** Org-mode
+
+C-c C-n/p 次のヘディング
+C-c C-f/b 次のヘディング　同じレベル
+C-c C-u 上のヘディングへ移動
+
+
+
+Org-modeのExport
+C-c C-2 h (setect html export) h (export as file)
+　教養番組はこれでいくか？
+
+
+M-↑	見出しを前に移動
+M-↓	見出しを後に移動
+M-→	見出しのレベルを増やす
+M-←	見出しのレベルを減らす
+M-S-→	子も含めて見出しのレベルを増やす
+M-S-←	子も含めて見出しのレベルを減らす
+C-u C-u C-u TAB	すべてを展開して表示
+
+
+
+キー	アクション
+C-c -	現在の行の下に横線を引く
+M-↑	行を上に移動
+M-↓	行を下に移動
+M-→	列を右に移動
+M-←	列を左に移動
+M-S-↑	行を削除
+M-S-↓	行を挿入
+M-S-←	列を削除
+M-S-→	列を挿入
+M-RET	入力欄を分割
+
+
 
 <details>
-<summary>答えと解説</summary>
+<summary>関連リンク</summary>
+
+https://orgmode.org/orgcard.pdf
+
+https://qiita.com/decoch/items/997b25a3bd09baaa8d8a#comments
+
+
+
 </details>
 
 

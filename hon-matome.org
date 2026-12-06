@@ -1,0 +1,73 @@
+#+TITLE: 最近読んだ本まとめ「人生諦めてる理系のおっさんが読んだ本」
+#+AUTHOR: 2355Toby, Toby the mudskipper
+#+DESCRIPTION: 読んだ本の内容を雑にまとめて、なるべく親父ギャグか短歌にします
+#+KEYWORDS: まとめ 本
+#+LANGUAGE: ja
+#+OPTIONS: toc:4 num:nil
+#+STARTUP: overview
+#+HTML_HEAD: <link rel="icon" href="https://awakura.github.io/toby64.png" sizes="64x64" type="image/png" />
+#+HTML_HEAD: <link rel="icon" href="https://awakura.github.io/toby32.png" sizes="32x32" type="image/png" />
+#+HTML_HEAD: <link rel="apple-touch-icon-precomposed" href="https://awakura.github.io/toby150.png" />
+#+HTML_HEAD: <meta name="keywords" content="まとめ,本,親父ギャグ" />
+#+OPTIONS: ^:nil
+
+---
+
+[Return to top](https://awakura.github.io/)
+
+[Twitter : homemaku](https://x.com/homemaku)
+
+[2355toby トビハゼ「トビー」のほぼ毎日更新](https://www.youtube.com/channel/UCFq06QurrYT58m7wzqy1MZQ)
+___
+
+* 最近読んだ本を雑にまとめるページ
+
+にわかの科学ファンです。有機化学B4、生化学M1,2。30年前
+
+** 自然科学
+
+*** 地学
+
+
+
+**** 付加体地質学　共立出版
+
+おすすめ度：　95/100　激斜め読みでもいいから、いっぺん読んどく価値あり。
+
+素人分かりやすさ度： 5/100　素人にわかってもらう気はない。ただ、メモ取れば異分野でも読めるレベルにしてくれている。ありがとう。
+
+全然知らなくてびっくりする度合い：95/100　衝撃度合いは高い。
+
+地学やった事ないので「上から降ってきたものが順に積もって地層になって、プレートテクトニクスで褶曲してるだけ」と思ってたので衝撃だった。
+プレートとプレートがぶつかった時に、陸地から落ちてきたものや海洋沈降物、プレートから剥ぎ取られたものが溜まる、それが付加体。その付加体が隆起し陸地になったりとかしているので、露頭の地層も上からじゅんに古くなるとか単純なものではなく、時間順序などを注意深く見る必要がある。つまり、プレートは付加体によってデコられている。ちなみにプレート同士がぶつかった際、引き剥がされた部分をデコルマン（引き剥がし）と呼ぶので、デコルマンによってデコられている地層があるということである（ドヤッ）
+逆に、プレートよりも最近の地表や海底の状況がわかるので、便利だそう。
+
+
+
+** 人文科学
+
+** エンタメ本
+
+** 定期的に見直した方が良い本
+
+
+
+* footer
+
+
+[Return to top](https://awakura.github.io/)
+
+[Twitter : homemaku](https://x.com/homemaku)
+
+[2355toby トビハゼ「トビー」のほぼ毎日更新](https://www.youtube.com/channel/UCFq06QurrYT58m7wzqy1MZQ)
+
+
+---
+
+@2355toby
+
+
+
+
+
+
